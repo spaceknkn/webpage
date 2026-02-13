@@ -1,6 +1,7 @@
 import Image from 'next/image';
 import Link from 'next/link';
 import { DJ } from '@/lib/data';
+import { getImagePath } from '@/lib/utils';
 
 interface DJCardProps {
   dj: DJ;
@@ -13,7 +14,7 @@ export default function DJCard({ dj }: DJCardProps) {
       <div className="relative aspect-square bg-zinc-900 overflow-hidden">
         {dj.image ? (
           <Image
-            src={dj.image}
+            src={getImagePath(dj.image!)}
             alt={dj.name}
             fill
             className="object-cover grayscale group-hover:grayscale-0 transition-all duration-300"
@@ -26,7 +27,7 @@ export default function DJCard({ dj }: DJCardProps) {
           </div>
         )}
       </div>
-      
+
       {/* Name below - minimal */}
       <div className="mt-2 text-center">
         <h3 className="text-white text-[11px] tracking-widest uppercase">

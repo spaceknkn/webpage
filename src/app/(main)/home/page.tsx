@@ -5,6 +5,7 @@ import Image from 'next/image';
 import Link from 'next/link';
 import DJCard from '@/components/DJCard';
 import { djs, DJ } from '@/lib/data';
+import { getImagePath } from '@/lib/utils';
 
 // Weighted random selection function
 function getWeightedRandomDJs(count: number): DJ[] {
@@ -52,7 +53,7 @@ export default function HomePage() {
       {/* Background Image - Fixed */}
       <div className="fixed inset-0 z-0">
         <Image
-          src="/background.jpg"
+          src={getImagePath("/background.jpg")}
           alt="Background"
           fill
           className="object-cover"

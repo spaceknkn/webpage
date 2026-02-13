@@ -5,6 +5,7 @@ import Image from 'next/image';
 import Link from 'next/link';
 import { useState, useMemo, Suspense } from 'react';
 import { getCategories, getDJsByCategory } from '@/lib/data';
+import { getImagePath } from '@/lib/utils';
 
 function RosterContent() {
   const searchParams = useSearchParams();
@@ -104,7 +105,7 @@ function RosterContent() {
                     <div className="relative aspect-square rounded-full overflow-hidden bg-neutral-100 mx-auto w-full max-w-[160px] transition-transform duration-300 group-hover:scale-105">
                       {dj.image ? (
                         <Image
-                          src={dj.image}
+                          src={getImagePath(dj.image!)}
                           alt={dj.name}
                           fill
                           className="object-cover grayscale group-hover:grayscale-0 transition-all duration-300"
@@ -141,7 +142,7 @@ function RosterContent() {
                     <div className="relative w-12 h-12 rounded-full overflow-hidden bg-neutral-200 flex-shrink-0">
                       {dj.image ? (
                         <Image
-                          src={dj.image}
+                          src={getImagePath(dj.image!)}
                           alt={dj.name}
                           fill
                           className="object-cover grayscale group-hover:grayscale-0 transition-all duration-300"

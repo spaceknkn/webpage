@@ -2,6 +2,7 @@ import { notFound } from 'next/navigation';
 import Image from 'next/image';
 import Link from 'next/link';
 import { djs, getDJBySlug } from '@/lib/data';
+import { getImagePath } from '@/lib/utils';
 import BookNowButton from '@/components/BookNowButton';
 import ExpandableBio from '@/components/ExpandableBio';
 
@@ -46,7 +47,7 @@ export default async function DJDetailPage({ params }: PageProps) {
             {/* DJ Background Image */}
             {dj.image ? (
               <Image
-                src={dj.image}
+                src={getImagePath(dj.image!)}
                 alt={dj.name}
                 fill
                 className="object-cover"
@@ -127,7 +128,7 @@ export default async function DJDetailPage({ params }: PageProps) {
               <div key={i} className="relative aspect-square overflow-hidden bg-neutral-900">
                 {dj.image && (
                   <Image
-                    src={dj.image}
+                    src={getImagePath(dj.image!)}
                     alt={`Photo ${i}`}
                     fill
                     className="object-cover grayscale hover:grayscale-0 transition-all duration-300"
