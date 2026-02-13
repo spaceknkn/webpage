@@ -3,6 +3,7 @@
   name: string;
   slug: string;
   category?: string;
+  subcategory?: string;
   genre: string;
   bio: string;
   image?: string;
@@ -23,7 +24,7 @@ export const djs: DJ[] = [
     id: '1',
     name: 'SoUL (from Seoul)',
     slug: 'soul',
-    category: 'Director, DJ',
+    category: 'DJ',
     genre: 'Open Format, House, EDM, Etc',
     bio: `SoUL is a DJ and label owner with over 20 years of experience in various fields including club director, festival planning, operation, event promotion, and marketing in Korea. SoUL published the very first DJing & Party Planning Book in Korea and there is no doubt saying that he is a pioneer of 'Korea EDM Scene' which runs projects that He produced and taught Djing to many Korea's celebrities like ?④퇋由?Nam Gyu Ri),?좉굔(Yu Gun),and ?ъ?吏?Shim Eun Jin), 議고븳??Cho Han Sun), ?댁셿(Ewan), ?좉굔(Yugun) SoUL pursues not only sets of sound limited and stuck in one genre, but he seeks 'Advanced Electronic Music' that is based on a variety of genre with analog sound such as disco, funky. Spin of SoUL flown over from his finger tips has the 'soul', the 'drama' with strong dynamic impression like Korea that he had lived in. Currently, he has launched a label called 'The Compass Ent' targeting the newly growing dance music scene along with Kpop. From 2022 to 2023, over 150 events with over +10 DJs from Kpop idols were successfully held in Asia and elsewhere. SoUL in charge of directing the monthly Kpop Event held at Omni & Alta in Taiwan, and Kpop DJ Events in Macau, China, Thailand, Malaysia, etc. are in progress with partners.`,
     image: '/artists/SoUL/000.jpg',
@@ -52,7 +53,7 @@ export const djs: DJ[] = [
     id: '3',
     name: 'Vandalrock',
     slug: 'vandalrock',
-    category: 'Director, Producer, DJ',
+    category: 'Producer, DJ',
     genre: 'Open Format, EDM',
     bio: `Vandal Rock is a producer and DJ, music director of the World DJ Festival, and director of Future Club. He won the DJ survival show "WET!" and has performed at major festivals like Ultra Music Festival, World Club Dome, and World DJ Festival, sharing stages with Ti챘sto, Zedd, and Steve Aoki. As a producer, he gained attention with the hit track "SWAY" and expanded into concert arrangements and K-POP production. With his versatile musical spectrum, he delivers setlists that captivate both festival crowds and EDM fans.`,
     image: '/artists/Vandalrock/000.jpg',
@@ -76,7 +77,7 @@ export const djs: DJ[] = [
     id: '5',
     name: 'Arkins',
     slug: 'arkins',
-    category: 'Director, Producer, DJ',
+    category: 'Producer, DJ',
     genre: 'K-bounce',
     bio: `Insoo Park (a.k.a Arkins) is a music producer and DJ based in Seoul, Republic of Korea. Arkins has been trying not only electro house but also various styles of music, while every his track is ranked on the Beatport chart. His experiences on both originals and remixes hit hard around the world, nowadays it's not difficult to find his tunes on the streets too. The movement he has made with his team, nowhere nowhere is spreading out to pop-industry over the club scene.`,
     image: '/artists/Arkins/000.jpg',
@@ -268,7 +269,7 @@ export const djs: DJ[] = [
     id: '21',
     name: 'Siena',
     slug: 'siena',
-    category: 'DJ, Model',
+    category: 'DJ',
     genre: 'Open Format, EDM',
     bio: `As a top model, DJ SIENA has participated in many festivals and events around Asia, also has earned her fame as a multi-talented entertainer in advertising, TV program, fashion, sports industries. Pursuing the best in every way, after long preparation she debuted as a EDM DJ, now she is lifting her head around Korea and Asia each countries. As a beautiful and talented female DJ she has been receiving attention from whole the world beyond Korea, China and East Asia, now more and more has become popular.`,
     image: '/artists/Siena/000.JPG',
@@ -304,7 +305,7 @@ export const djs: DJ[] = [
     id: '24',
     name: 'Gaho',
     slug: 'gaho',
-    category: 'DJ, Idol',
+    category: 'DJ',
     genre: 'Open Format, EDM',
     bio: ``,
     image: '/artists/Gaho/000.JPG',
@@ -364,7 +365,7 @@ export const djs: DJ[] = [
     id: '29',
     name: 'NotXerius',
     slug: 'notxerius',
-    category: 'Director, Producer, DJ',
+    category: 'Producer, DJ',
     genre: 'Open Format, EDM',
     bio: `Notxerius is a Dj duo who take pride in their uniqueness. Coming from South Korea, they now own one of Asia's top clubs in Bangkok: Muin Bangkok. With this on their shoulders, they are quickly rising to work super stardom. With their experience from the past, they have a special set of skills that are already putting them on the map in terms of releases as well. With support from world's most renown artists, as well as an accumulated amount of 55 Million Spotify streams, Notxerius intends to take the scene by storm with their music.`,
     image: '/artists/NotXerius/000.JPG',
@@ -436,7 +437,7 @@ export const djs: DJ[] = [
     id: '35',
     name: 'MUKTHI',
     slug: 'mukthi',
-    category: 'DJ, Actress',
+    category: 'DJ',
     genre: 'Open Format, EDM',
     bio: `She is well known actress in Korea. Now, She has burst on to the DJ Scene`,
     image: '/artists/Mukthi/000.jpg',
@@ -473,7 +474,7 @@ export const djs: DJ[] = [
     id: '38',
     name: 'Dipcod',
     slug: 'dipcod',
-    category: 'Director, DJ',
+    category: 'DJ',
     genre: 'Techno',
     bio: `Based on Techno and House music, DIPCOD is a veteran DJ and producer who has been an active force in Seoul占쏙옙s electronic music scene for many years. From small underground clubs to large-scale music festivals, he has built extensive experience performing across a wide range of stages, including supporting international top-tier artists such as Timmy Trumpet, Steve Aoki, Lost Frequencies, W&W, Blasterjaxx, Maddix, Tujamo, HAAi, Christian Smith, and Pig&Dan during their shows in Korea. Drawing on this diverse background, DIPCOD consistently captivates dance floors in any setting, keeping listeners moving with his dynamic and rhythm driven sets, and maintaining a loyal and growing fanbase. dipcod.kr@gmail.com His creative mixing style blends the bass-heavy and tribal essence of techno with elements sampled from jazz, soul, funk, and rock, offering audiences a fresh and ever-evolving musical panorama with each performance. Currently, DIPCOD is focused on producing more progressive and experimental music, while also serving as the Music Director of Club Chroma at Paradise City, the largest-scale club venue in Korea.`,
     image: '/artists/Dipcod/000.jpg',
@@ -509,7 +510,8 @@ export const djs: DJ[] = [
     id: '41',
     name: 'DJ Heejae',
     slug: 'dj-heejae',
-    category: 'DJ, Idol, Dancer',
+    category: 'DJ, Performance',
+    subcategory: 'Dancer',
     genre: 'EDM, Hard Style, Kpop',
     bio: `DJ Heejae made her dazzling debut in 2017 as a K-pop idol through the show 'Queendom.' She immediately captured attention with her exceptional dance skills and charismatic performances. Since then, she has continued to shine as the main dancer in the group XOX. Renowned for her powerful dancing abilities, DJ Heejae enthralls audiences with her mesmerizing stage presence. She skillfully showcases a variety of DJing styles, including tech house and hardstyle, seamlessly blending music and dance into captivating performances. Her unique talent lies in harmoniously blending K-pop elements with her DJing, creating distinctive and outstanding stages. DJ Heejae is an artist of remarkable versatility, and her singing and rapping skills are forces to be reckoned with. Her musical spectrum is diverse, and she showcases her creative prowess on stage. Her dedication to musical exploration and performance passion brings audiences a unique and memorable experience. Continuously pushing her artistic boundaries, DJ Heejae is a multi-talented artist, and the anticipation for her future endeavors is high.`,
     image: '/artists/DJ Heejae/000.jpeg',
@@ -521,7 +523,8 @@ export const djs: DJ[] = [
     id: '42',
     name: 'Liha (Produce48)',
     slug: 'liha',
-    category: 'DJ, Idol, Dancer',
+    category: 'DJ, Performance',
+    subcategory: 'Dancer',
     genre: 'EDM, Hard Style, Kpop',
     bio: `DJ Liha, a DJ endowed with abundant musical talent, found herself in the midst of the intense competition in the world of K-pop before venturing into DJing. As a contestant who survived until the eighth round of the 2018 Produce 48, a program epitomized by groups like IZ*ONE, she received strong support from mentors. In her quest to explore her potential on a larger stage, DJ Liha chose to step back from her activities as a K-pop idol and embarked on a new challenge as a DJ. From the atmospheric sounds of house music to the heart-pounding beats of hardstyle, she aims to showcase her talent, not just playing music based on trends, but to connect with the many fans who support her. Her dream is to communicate with them through music on various stages and venues.`,
     image: '/artists/Liha/000.jpg',
@@ -533,7 +536,8 @@ export const djs: DJ[] = [
     id: '43',
     name: 'DJ Kyuria',
     slug: 'dj-kyuria',
-    category: 'DJ, Dancer',
+    category: 'DJ, Performance',
+    subcategory: 'Dancer',
     genre: 'EDM, Hard Style, Kpop',
     bio: `Kyuria, who has been a dancer and influencer in Kpop and Korea for several years, will take on the challenge of becoming a DJ starting in 2024. With her outstanding dancing skills and charismatic performances, she immediately captured the attention of audiences at performances in Korea, Taiwan, Vietnam, etc. Her extraordinary talent of creating a unique and outstanding stage by harmoniously combining K-pop elements and DJing is a talent that is unique to her. DJ Kyuria, is an artist with outstanding versatility, and her performances skillfully communicate with fans and present energetic stages. Her musical spectrum is diverse and she showcases her creative abilities on stage. Her dedication to musical exploration and passion for performance creates unique and memorable experiences for audiences. As a versatile artist who is constantly expanding his artistic boundaries, we have high expectations for the future of DJ Kyuria`,
     image: '/artists/DJ Kyuria/000.jpg',
@@ -557,7 +561,7 @@ export const djs: DJ[] = [
     id: '45',
     name: 'DJ U.NA',
     slug: 'dj-una',
-    category: 'DJ, Model',
+    category: 'DJ',
     genre: 'EDM, Hard Style, Kpop',
     bio: `DJ U.NA IS A SOUTH KOREAN DJ WHO SEAMLESSLY BLENDS K-POP, HIP-HOP, AND EDM INTO DYNAMIC SETS THAT CAPTIVATE BOTH PREMIUM EVENTS AND HIGH-ENERGY FESTIVAL STAGES. WITH HER MULTIFACETED BACKGROUND AS AN INFLUENCER, RACING MODEL, AND FITNESS MODEL, SHE ENHANCES EVERY PERFORMANCE WITH ELEGANT STAGE PRESENCE, EXPRESSIVE DANCE, AND STRIKING VISUALS?CREATING SHOWS THAT ARE AT ONCE STYLISH AND UNFORGETTABLE.`,
     image: '/artists/DJ Una/000.JPG',
@@ -593,7 +597,7 @@ export const djs: DJ[] = [
     id: '48',
     name: 'Jiwoo',
     slug: 'jiwoo',
-    category: 'DJ, Model',
+    category: 'DJ',
     genre: 'House',
     bio: `Jiwoo is a DJ as well as an active fashion model with 7 years of experience in ads, campaigns and runways for brands of Korea and international. With deep understanding of image, rhythm, and atmosphere I naturally create music and performance. Not only in underground scene, but also in major scene, I curates immersive, genre blending DJ sets that balance storytelling, groove, and emotional depth. I communicate well with audience based on artistic instinct and crowd intuition built on stage and behind camera as a fashion model for many years.`,
     image: '/artists/Jiwoo/000.jpg',
@@ -605,7 +609,8 @@ export const djs: DJ[] = [
     id: '49',
     name: 'DJ Riya',
     slug: 'dj-riya',
-    category: 'DJ, Dancer',
+    category: 'DJ, Performance',
+    subcategory: 'Dancer',
     genre: 'EDM, Hard Style, Kpop',
     bio: `A young girl who loves dance and the energy on the music stage and wants to constantly share her small but strong energy with people. The girl's name is DJ Riya Although her dream of becoming an idol has been postponed for a while, this girl, who is showing more activities as a DJ and dancer than anyone else, wants to get out of Korea and communicate with people on a bigger stage. As DJ Riya promises to bring the energy that she couldn't fully express in the Asia Dance music scene, delivering even more dynamic performances and sharing joyful energy with fans on various stages. As a versatile artist who constantly pushes the boundaries of her artistry, we have high expectations for the future of both DJ Riya`,
     image: '/artists/DJ Riya/000.jpg',
@@ -701,7 +706,7 @@ export const djs: DJ[] = [
     id: '57',
     name: 'Hyebin(Momoland) & S2',
     slug: 's2',
-    category: 'DJ, Idol',
+    category: 'DJ',
     genre: 'EDM',
     bio: `S2 is a veteran DJ who has been active in famous clubs and festivals for over 10 years. He has a large fanbase thanks to his ability to lead the atmosphere and synchronize with the crowd. Having built a unique sound based on Progressive House and Techno, he actively showcases his music at Korea占쏙옙s most famous festivals, including World DJ Festival, S2O Korea, Ultra Korea, and Waterbomb. He has also successfully performed internationally, being invited to S2O Taiwan, the Music Asia Connect Festival (an Ultra Miami pre-party) in the US, and Ultra Japan, as well as performing in Thai clubs. Furthermore, he is currently leading the way in domestic music education as a special professor teaching DJing and music at a university.`,
     image: '/artists/S2/000.jpg',
@@ -713,7 +718,7 @@ export const djs: DJ[] = [
     id: '58',
     name: '티占싣띰옙 (화占쏙옙)',
     slug: 'artist-58',
-    category: 'DJ, Idol',
+    category: 'DJ',
     genre: 'EDM',
     bio: `티占싣띰옙 화占쏙옙`,
     imagePosition: 'center center',
@@ -724,7 +729,7 @@ export const djs: DJ[] = [
     id: '59',
     name: '占쏙옙占싸븝옙占쏙옙(占쏙옙占쏙옙占쏙옙)',
     slug: 'artist-59',
-    category: 'DJ, Idol',
+    category: 'DJ',
     genre: 'EDM',
     bio: `占쏙옙占싸븝옙占쏙옙 占쏙옙占쏙옙占쏙옙`,
     imagePosition: 'center center',
@@ -747,7 +752,8 @@ export const djs: DJ[] = [
     id: '61',
     name: 'DJ Hyunah',
     slug: 'dj-hyunah',
-    category: 'DJ, Idol, Dancer',
+    category: 'DJ, Performance',
+    subcategory: 'Dancer',
     genre: 'EDM, Hard Style, Kpop',
     bio: `After a long period as an idol trainee, Hyunah fell in love with the charm of EDM and began her career as a DJ. Driven by a special passion for music, her main genre is powerful Big Room, through which she delivers high-energy performances at every show. Furthermore, DJ Hyunah creates original K-pop mashups in her own style, gaining love from both domestic and international fans. At the 2024 S2O Festival in Thailand, she proved herself as a talented DJ who leads the atmosphere, combining her exceptional dancing skills with her DJing to dance and enjoy the music together with the audience.`,
     image: '/artists/DJ Hyunah/000.jpg',
@@ -832,7 +838,7 @@ export const djs: DJ[] = [
     id: '68',
     name: 'Suvin',
     slug: 'suvin',
-    category: 'DJ, Idol',
+    category: 'DJ',
     genre: 'K-bounce, EDM',
     bio: `Moving beyond her time as a member of the girl group Dal Shabet and the solo artist Dalsooobin, Suvin is currently pioneering a new and original musical world as a DJ. Her DJing goes beyond standard performances; she reinterprets K-pop on the global stage to convey pride in Korean culture while sharing intense energy with her audience. On stage, she creates magical moments that unite the music and the crowd, often leading to fans singing along to her tracks. These moments of connection serve as her fuel to always provide the best performance. Suvin does not stop at DJing; she also produces her own tracks, ranging from intense summer anthems to emotional mid-tempo songs. This journey is not just a turning point for her, but a process of reinterpreting and expanding K-pop on the world stage`,
     image: '/artists/Suvin/000.jpg',
@@ -1053,4 +1059,39 @@ export function getCategories(): string[] {
     }
   });
   return Array.from(cats);
+}
+
+export function getMainCategories(): string[] {
+  return ['DJ', 'Performance'];
+}
+
+export function getGenres(): string[] {
+  const genres = new Set<string>();
+  djs.forEach(dj => {
+    if (dj.category?.includes('DJ') && dj.genre) {
+      dj.genre.split(',').forEach(g => genres.add(g.trim()));
+    }
+  });
+  return Array.from(genres).sort();
+}
+
+export function getPerformanceSubcategories(): string[] {
+  return ['Dancer Team', 'Dancer', 'VJ', 'Live Session'];
+}
+
+export function getDJsByFilter(mainCategory: string | null, subFilter?: string | null): DJ[] {
+  const sorted = [...djs].sort((a, b) => (b.weight || 0) - (a.weight || 0));
+  if (!mainCategory) return sorted;
+
+  let filtered = sorted.filter(dj => dj.category?.includes(mainCategory));
+
+  if (subFilter) {
+    if (mainCategory === 'DJ') {
+      filtered = filtered.filter(dj => dj.genre?.split(',').map(g => g.trim()).includes(subFilter));
+    } else if (mainCategory === 'Performance') {
+      filtered = filtered.filter(dj => dj.subcategory === subFilter);
+    }
+  }
+
+  return filtered;
 }

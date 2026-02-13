@@ -4,17 +4,25 @@ import { useSearchParams, useRouter } from 'next/navigation';
 import Image from 'next/image';
 import Link from 'next/link';
 import { useState, useMemo, Suspense } from 'react';
-import { getCategories, getDJsByCategory } from '@/lib/data';
+import { getMainCategories, getGenres, getPerformanceSubcategories, getDJsByFilter } from '@/lib/data';
 import { getImagePath } from '@/lib/utils';
 
 function RosterContent() {
   const searchParams = useSearchParams();
   const router = useRouter();
   const view = searchParams.get('view') || 'grid';
-  const [selectedCategory, setSelectedCategory] = useState<string | null>(null);
+  const [selectedMainCategory, setSelectedMainCategory] = useState<string | null>(null);
+  const [selectedSubFilter, setSelectedSubFilter] = useState<string | null>(null);
 
-  const categories = useMemo(() => getCategories(), []);
-  const filteredDJs = useMemo(() => getDJsByCategory(selectedCategory), [selectedCategory]);
+  const mainCategories = useMemo(() => getMainCategories(), []);
+  const genres = useMemo(() => getGenres(), []);
+  const performanceSubs = useMemo(() => getPerformanceSubcategories(), []);
+  const filteredDJs = useMemo(() => getDJsByFilter(selectedMainCategory, selectedSubFilter), [selectedMainCategory, selectedSubFilter]);
+
+  const handleMainCategory = (cat: string | null) => {
+    setSelectedMainCategory(cat);
+    setSelectedSubFilter(null);
+  };
 
   const toggleView = (newView: string) => {
     if (newView === 'grid') {
@@ -40,22 +48,22 @@ function RosterContent() {
         {/* Content Area */}
         <div className="py-12 px-4 md:px-8 bg-white">
           <div className="max-w-6xl mx-auto">
-            {/* Category Filter */}
-            <div className="flex flex-wrap items-center justify-center gap-2 mb-8">
+            {/* Main Category Filter */}
+            <div className="flex flex-wrap items-center justify-center gap-2 mb-4">
               <button
-                onClick={() => setSelectedCategory(null)}
-                className={`px-4 py-2 text-xs tracking-widest uppercase transition-all border ${selectedCategory === null
+                onClick={() => handleMainCategory(null)}
+                className={`px-4 py-2 text-xs tracking-widest uppercase transition-all border ${selectedMainCategory === null
                   ? 'bg-black text-white border-black'
                   : 'bg-transparent text-neutral-500 border-neutral-300 hover:text-black hover:border-black'
                   }`}
               >
                 All
               </button>
-              {categories.map((category) => (
+              {mainCategories.map((category) => (
                 <button
                   key={category}
-                  onClick={() => setSelectedCategory(category)}
-                  className={`px-4 py-2 text-xs tracking-widest uppercase transition-all border ${selectedCategory === category
+                  onClick={() => handleMainCategory(category)}
+                  className={`px-4 py-2 text-xs tracking-widest uppercase transition-all border ${selectedMainCategory === category
                     ? 'bg-black text-white border-black'
                     : 'bg-transparent text-neutral-500 border-neutral-300 hover:text-black hover:border-black'
                     }`}
@@ -64,6 +72,61 @@ function RosterContent() {
                 </button>
               ))}
             </div>
+
+            {/* Sub-category Filter */}
+            {selectedMainCategory === 'DJ' && (
+              <div className="flex flex-wrap items-center justify-center gap-1.5 mb-8">
+                <button
+                  onClick={() => setSelectedSubFilter(null)}
+                  className={`px-3 py-1.5 text-[10px] tracking-wider uppercase transition-all rounded-full ${selectedSubFilter === null
+                    ? 'bg-orange-500 text-white'
+                    : 'bg-neutral-100 text-neutral-500 hover:bg-neutral-200 hover:text-black'
+                    }`}
+                >
+                  All
+                </button>
+                {genres.map((genre) => (
+                  <button
+                    key={genre}
+                    onClick={() => setSelectedSubFilter(genre)}
+                    className={`px-3 py-1.5 text-[10px] tracking-wider uppercase transition-all rounded-full ${selectedSubFilter === genre
+                      ? 'bg-orange-500 text-white'
+                      : 'bg-neutral-100 text-neutral-500 hover:bg-neutral-200 hover:text-black'
+                      }`}
+                  >
+                    {genre}
+                  </button>
+                ))}
+              </div>
+            )}
+
+            {selectedMainCategory === 'Performance' && (
+              <div className="flex flex-wrap items-center justify-center gap-1.5 mb-8">
+                <button
+                  onClick={() => setSelectedSubFilter(null)}
+                  className={`px-3 py-1.5 text-[10px] tracking-wider uppercase transition-all rounded-full ${selectedSubFilter === null
+                    ? 'bg-orange-500 text-white'
+                    : 'bg-neutral-100 text-neutral-500 hover:bg-neutral-200 hover:text-black'
+                    }`}
+                >
+                  All
+                </button>
+                {performanceSubs.map((sub) => (
+                  <button
+                    key={sub}
+                    onClick={() => setSelectedSubFilter(sub)}
+                    className={`px-3 py-1.5 text-[10px] tracking-wider uppercase transition-all rounded-full ${selectedSubFilter === sub
+                      ? 'bg-orange-500 text-white'
+                      : 'bg-neutral-100 text-neutral-500 hover:bg-neutral-200 hover:text-black'
+                      }`}
+                  >
+                    {sub}
+                  </button>
+                ))}
+              </div>
+            )}
+
+            {selectedMainCategory === null && <div className="mb-8" />}
 
             {/* View Toggle */}
             <div className="flex items-center justify-center gap-4 mb-12">
