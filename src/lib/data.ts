@@ -35,7 +35,7 @@ export const djs: DJ[] = [
     soundcloud: 'https://soundcloud.com/mixbysoul',
     soundcloudEmbed: 'https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/soundcloud%253Atracks%253A1868335626&color=%23ff5500&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true&visual=true',
     spotify: 'https://open.spotify.com/artist/37Ijsuntk0BXRewNx9id3K',
-    weight: 10,
+    weight: 8,
   },
   {
     id: '2',
@@ -1062,7 +1062,7 @@ export function getCategories(): string[] {
 }
 
 export function getMainCategories(): string[] {
-  return ['DJ', 'Performance'];
+  return ['DJ', 'Producer', 'Performance'];
 }
 
 export function getGenres(): string[] {
